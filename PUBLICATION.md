@@ -11,8 +11,12 @@ This repository preserves the complete contents of the published
 The extension license and notices are included in `extension/`.
 File contents and line endings are preserved exactly as published.
 
+## Language support
+
+The static grammar follows Lispex 1.21-era syntax. The mirrored 0.3.1 extension uses `lispex lsp` from installed Native Lispex 1.21.2 or later. The extension does not bundle the runtime or establish Lispex 2.0 compatibility.
+
 ## Links
 
-- [Lispex documentation](https://www.lispex.com/en/docs)
+- [Lispex 1.21 documentation](https://www.lispex.com/v1.21/en/docs)
 - [Lispex on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=studiohaze.lispex)
 - [Lispex on Open VSX](https://open-vsx.org/extension/studiohaze/lispex)
